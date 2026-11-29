@@ -12,7 +12,7 @@ Building web experiences with curiosity and a love for technology.
 
 AI와 함께 사람에게 이로운 가능성과 방법을 찾는 개발자입니다.<br>
 Just a dev exploring ways to make life better with AI.<br>
-AIと一緒に、人の役に立つ可能性や方法を探しています。
+AIと一緒に、人の役に立つ可能性や方法を探しているエンジニアです。
 
 <br>
 
