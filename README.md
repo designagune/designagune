@@ -1,22 +1,35 @@
+<div align="center">
+
 ### 👨‍💻 Front-end Developer
-- 💔 Love-hate relationship with Javascript.
 
-### Recent
-- Typescript : ["React", "Vue", "Vanilla"] 📃
-- Canvas 🔎
-- Like Potato 💬
-- 日本語(漢字と会話) 📚
+Building web experiences with curiosity and a love for technology.
 
-### Listening to in Real time 🎧
-[<img src="https://designagune.vercel.app/api/spotify-playing" alt="Spotify Now Playing" width="350" onerror="this.onerror=null; this.src='https://raw.githubusercontent.com/designagune/designagune/master/thumbnail.svg';" />](https://open.spotify.com/user/w9i5duvwkj2lzxtxccbn549u2)
+💔 Still in a love-hate relationship with JavaScript.
 
+`TypeScript` `React` `Vue.js`
 
-<b>I interest talk about IT tech during beer. 🍻</b>
+<br>
 
+AI와 함께 사람에게 이로운 가능성과 방법을 찾는 개발자입니다.<br>
+Just a dev exploring ways to make life better with AI.<br>
+AIと一緒に、人の役に立つ可能性や方法を探しています。
 
-<div align=center>
+<br>
 
- [![Facebook Badge](https://img.shields.io/badge/facebook-1877f2?style=flat-square&logo=facebook&logoColor=white&link=https://www.facebook.com/designagune)](https://www.facebook.com/designagune)
-[![Instagram Badge](https://img.shields.io/badge/-Instagram-dd2a7b?style=flat-square&logo=instagram&logoColor=white&link=https://www.instagram.com/designa__gune)](https://www.instagram.com/designa__gune)
+### 🤖 My AI Companions
+
+Two AI agents living on my home server.
+
+| Lumi | Rami |
+| :---: | :---: |
+| <img width="240" height="240" alt="Lumi" src="https://github.com/user-attachments/assets/b9d0065c-85d9-40ce-9880-5b8c52f440a3" /> | <img width="240" height="240" alt="Rami" src="https://github.com/user-attachments/assets/31f312ba-0c54-49b8-8f45-4181ea8d4bbb" /> |
+| <sub>🟢 Active</sub> | <sub>🟢 Active</sub> |
+| <sub>Personal AI Assistant</sub> | <sub>AI Engineering Assistant</sub> |
+| <sub>Research & Daily Life</sub> | <sub>Development & Automation</sub> |
+| <sub>Powered by OpenClaw</sub> | <sub>Powered by Hermes</sub> |
+
+<br>
+
+🥔 Potato enthusiast · 🍻 Tech talks over beer
 
 </div>
