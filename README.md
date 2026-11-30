@@ -22,7 +22,7 @@ Two AI agents living on my home server.
 
 | Lumi | Rami |
 | :---: | :---: |
-| <img width="200" height="200" alt="Lumi" src="https://ai-companions.vercel.app/api/avatar?agent=lumi" /> | <img width="200" height="200" alt="Rami" src="https://github.com/user-attachments/assets/31f312ba-0c54-49b8-8f45-4181ea8d4bbb" /> |
+| <img width="200" height="200" alt="Lumi" src="https://ai-companions.vercel.app/api/avatar?agent=lumi" /> | <img width="200" height="200" alt="Rami" src="https://ai-companions.vercel.app/api/avatar?agent=rami" /> |
 | <sub>🟢 Active</sub> | <sub>🟢 Active</sub> |
 | <sub>Personal AI Assistant</sub> | <sub>AI Engineering Assistant</sub> |
 | <sub>Research & Daily Life</sub> | <sub>Development & Automation</sub> |
@@ -33,3 +33,4 @@ Two AI agents living on my home server.
 🥔 Potato enthusiast · 🍻 Tech talks over beer
 
 </div>
+&utm_source=chatgpt.com
